@@ -6,7 +6,7 @@ require (
 	github.com/gin-gonic/gin v1.9.1
 	github.com/go-redis/redis/v7 v7.0.0-beta.4
 	github.com/kardianos/service v1.0.0
-	github.com/sirupsen/logrus v1.4.2
+	github.com/sirupsen/logrus v1.8.3
 	github.com/toorop/gin-logrus v0.0.0-20190701131413-6c374ad36b67
 	gopkg.in/yaml.v2 v2.2.8
 )
